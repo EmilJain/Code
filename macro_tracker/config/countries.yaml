@@ -1,0 +1,149 @@
+countries:
+  - name: United States
+    code: US
+    currency: USD
+    bond_tickers:
+      - symbol: "^IRX"
+        maturity: "3M"
+      - symbol: "^FVX"
+        maturity: "5Y"
+      - symbol: "^TNX"
+        maturity: "10Y"
+      - symbol: "^TYX"
+        maturity: "30Y"
+    equity_index:
+      symbol: "^GSPC"
+      name: "S&P 500"
+    fx_pair: "EURUSD=X"
+    macro_keywords: ["Federal Reserve", "FOMC", "US CPI", "US GDP", "US unemployment"]
+    fred_series:
+      cpi: "CPIAUCSL"
+      gdp: "GDP"
+      unemployment: "UNRATE"
+      pmi: "NAPM"
+
+  - name: European Union
+    code: EU
+    currency: EUR
+    bond_tickers:
+      - symbol: "^DE10Y"
+        maturity: "10Y"
+      - symbol: "^DE2Y"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^STOXX50E"
+      name: "Euro Stoxx 50"
+    fx_pair: "EURUSD=X"
+    macro_keywords: ["ECB", "European Central Bank", "Eurozone CPI", "EU GDP"]
+
+  - name: Japan
+    code: JP
+    currency: JPY
+    bond_tickers:
+      - symbol: "^JP10Y"
+        maturity: "10Y"
+      - symbol: "^JP2Y"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^N225"
+      name: "Nikkei 225"
+    fx_pair: "JPY=X"
+    macro_keywords: ["Bank of Japan", "BOJ", "Japan CPI", "Japan GDP"]
+
+  - name: United Kingdom
+    code: GB
+    currency: GBP
+    bond_tickers:
+      - symbol: "^GB10Y"
+        maturity: "10Y"
+      - symbol: "^GB2Y"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^FTSE"
+      name: "FTSE 100"
+    fx_pair: "GBPUSD=X"
+    macro_keywords: ["Bank of England", "BOE", "UK CPI", "UK GDP"]
+
+  - name: China
+    code: CN
+    currency: CNY
+    bond_tickers:
+      - symbol: "CN10YT=RR"
+        maturity: "10Y"
+      - symbol: "CN2YT=RR"
+        maturity: "2Y"
+    equity_index:
+      symbol: "000001.SS"
+      name: "SSE Composite"
+    fx_pair: "USDCNY=X"
+    macro_keywords: ["PBOC", "China CPI", "China GDP", "China PMI"]
+
+  - name: Switzerland
+    code: CH
+    currency: CHF
+    bond_tickers:
+      - symbol: "CH10YT=RR"
+        maturity: "10Y"
+      - symbol: "CH2YT=RR"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^SSMI"
+      name: "SMI"
+    fx_pair: "CHF=X"
+    macro_keywords: ["SNB", "Swiss CPI", "Swiss GDP"]
+
+  - name: Canada
+    code: CA
+    currency: CAD
+    bond_tickers:
+      - symbol: "CA10YT=RR"
+        maturity: "10Y"
+      - symbol: "CA2YT=RR"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^GSPTSE"
+      name: "S&P/TSX Composite"
+    fx_pair: "CAD=X"
+    macro_keywords: ["Bank of Canada", "BoC", "Canada CPI", "Canada GDP"]
+
+  - name: Australia
+    code: AU
+    currency: AUD
+    bond_tickers:
+      - symbol: "AU10YT=RR"
+        maturity: "10Y"
+      - symbol: "AU2YT=RR"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^AXJO"
+      name: "ASX 200"
+    fx_pair: "AUDUSD=X"
+    macro_keywords: ["RBA", "Australia CPI", "Australia GDP"]
+
+  - name: Hong Kong
+    code: HK
+    currency: HKD
+    bond_tickers:
+      - symbol: "HK10YT=RR"
+        maturity: "10Y"
+      - symbol: "HK2YT=RR"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^HSI"
+      name: "Hang Seng"
+    fx_pair: "HKD=X"
+    macro_keywords: ["HKMA", "Hong Kong CPI", "Hong Kong GDP"]
+
+  - name: South Korea
+    code: KR
+    currency: KRW
+    bond_tickers:
+      - symbol: "KR10YT=RR"
+        maturity: "10Y"
+      - symbol: "KR2YT=RR"
+        maturity: "2Y"
+    equity_index:
+      symbol: "^KS11"
+      name: "KOSPI"
+    fx_pair: "KRW=X"
+    macro_keywords: ["Bank of Korea", "Korea CPI", "Korea GDP"]
